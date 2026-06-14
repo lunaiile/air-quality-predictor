@@ -1,0 +1,19 @@
+# Compiled output
+out/
+*.class
+
+# Weka jar (too large for GitHub — users add manually)
+lib/weka.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Your real data (keep sample, ignore personal datasets)
+data/algiers.csv
